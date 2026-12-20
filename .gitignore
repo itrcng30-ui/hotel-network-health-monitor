@@ -1,4 +1,11 @@
 config.json
-report.csv
+config.local.json
+*.local.json
+*.csv
+*.log
+*.bak
+*.zip
+.env
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
