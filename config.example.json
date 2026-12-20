@@ -1,1 +1,6 @@
-{"devices":[{"name":"Local test service","host":"127.0.0.1","port":8080}],"backups":[]}
+{
+  "devices": [
+    {"name": "Local demonstration service", "host": "127.0.0.1", "port": 8765}
+  ],
+  "backups": []
+}
