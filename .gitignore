@@ -1,0 +1,4 @@
+config.json
+report.csv
+__pycache__/
+*.pyc
